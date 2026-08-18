@@ -3,7 +3,12 @@ const fs = require("fs");
 const path = require("path");
 const { authenticate } = require("@google-cloud/local-auth");
 
-const SCOPES = ["https://www.googleapis.com/auth/drive"];
+const SCOPES = [
+  "https://www.googleapis.com/auth/drive",
+  "https://www.googleapis.com/auth/spreadsheets",
+  "https://www.googleapis.com/auth/gmail.send",
+  "https://www.googleapis.com/auth/calendar",
+];
 
 const CREDENTIALS_PATH = path.join(process.cwd(), "credentials.json");
 
